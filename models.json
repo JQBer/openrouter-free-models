@@ -1,0 +1,183 @@
+{
+ "checked": "2026-12-23",
+ "models": [
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "name": "Prime Intellect: INTELLECT-4",
+   "context": 1048576,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-12-19",
+   "until": null
+  },
+  {
+   "id": "recursive/flint-v1.1:free",
+   "name": "Recursive: Flint 1.1",
+   "context": 262144,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-12-02",
+   "until": null
+  },
+  {
+   "id": "scaledown/toolcall:free",
+   "name": "ScaleDown: Toolcall",
+   "context": 1000000,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-12-01",
+   "until": null
+  },
+  {
+   "id": "liquid/lfm-3-1.7b:free",
+   "name": "LiquidAI: LFM3-1.7B",
+   "context": 262144,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-11-06",
+   "until": null
+  },
+  {
+   "id": "particle-ai/particle-1:free",
+   "name": "Particle AI: Particle-1",
+   "context": 1048576,
+   "input": [
+    "text",
+    "image"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-10-28",
+   "until": null
+  },
+  {
+   "id": "nvidia/nemotron-3.5-super-vl:free",
+   "name": "NVIDIA: Nemotron 3.5 Super VL",
+   "context": 1000000,
+   "input": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-10-15",
+   "until": null
+  },
+  {
+   "id": "z-ai/glm-5.3:free",
+   "name": "Z.ai: GLM 5.3",
+   "context": 1048576,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-08-18",
+   "until": "2027-01-07"
+  },
+  {
+   "id": "nvidia/nemotron-3.5-lightning:free",
+   "name": "NVIDIA: Nemotron 3.5 Lightning",
+   "context": 1000000,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-08-11",
+   "until": null
+  },
+  {
+   "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+   "name": "NVIDIA: Nemotron 3 Ultra",
+   "context": 1000000,
+   "input": [
+    "text"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-06-04",
+   "until": null
+  },
+  {
+   "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+   "name": "NVIDIA: Nemotron 3 Nano Omni",
+   "context": 256000,
+   "input": [
+    "text",
+    "audio",
+    "image",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-04-28",
+   "until": null
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it:free",
+   "name": "Google: Gemma 4 26B A4B",
+   "context": 262144,
+   "input": [
+    "image",
+    "text",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-04-03",
+   "until": null
+  },
+  {
+   "id": "google/gemma-4-31b-it:free",
+   "name": "Google: Gemma 4 31B",
+   "context": 262144,
+   "input": [
+    "image",
+    "text",
+    "video"
+   ],
+   "output": [
+    "text"
+   ],
+   "tools": true,
+   "released": "2026-04-02",
+   "until": null
+  }
+ ]
+}
