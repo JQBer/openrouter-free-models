@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "models": [
   {
    "id": "prime-intellect/intellect-4:free",
@@ -100,7 +100,7 @@
    ],
    "tools": true,
    "released": "2026-08-18",
-   "until": "2027-01-07"
+   "until": null
   },
   {
    "id": "nvidia/nemotron-3.5-lightning:free",

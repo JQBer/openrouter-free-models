@@ -2,7 +2,7 @@
 
 # Бесплатные модели OpenRouter
 
-**12 моделей**, к которым сейчас можно обращаться бесплатно. Список каждый день сверяется с открытым API OpenRouter. Последняя проверка: 2026-12-23.
+**12 моделей**, к которым сейчас можно обращаться бесплатно. Список каждый день сверяется с открытым API OpenRouter. Последняя проверка: 2026-12-24.
 
 | Модель | ID | Контекст | Что понимает | Инструменты | Доступна до |
 | - | - | - | - | - | - |
@@ -12,7 +12,7 @@
 | [LiquidAI: LFM3-1.7B](https://openrouter.ai/liquid/lfm-3-1.7b:free) | `liquid/lfm-3-1.7b:free` | 262K | текст | да |  |
 | [Particle AI: Particle-1](https://openrouter.ai/particle-ai/particle-1:free) | `particle-ai/particle-1:free` | 1M | текст, картинки | да |  |
 | [NVIDIA: Nemotron 3.5 Super VL](https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free) | `nvidia/nemotron-3.5-super-vl:free` | 1M | текст, картинки, видео | да |  |
-| [Z.ai: GLM 5.3](https://openrouter.ai/z-ai/glm-5.3:free) | `z-ai/glm-5.3:free` | 1M | текст | да | 2027-01-07 |
+| [Z.ai: GLM 5.3](https://openrouter.ai/z-ai/glm-5.3:free) | `z-ai/glm-5.3:free` | 1M | текст | да |  |
 | [NVIDIA: Nemotron 3.5 Lightning](https://openrouter.ai/nvidia/nemotron-3.5-lightning:free) | `nvidia/nemotron-3.5-lightning:free` | 1M | текст | да |  |
 | [NVIDIA: Nemotron 3 Ultra](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1M | текст | да |  |
 | [NVIDIA: Nemotron 3 Nano Omni](https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free) | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | текст, звук, картинки, видео | да |  |
@@ -51,7 +51,7 @@ curl -s https://raw.githubusercontent.com/JQBer/openrouter-free-models/main/mode
 
 ## Изменения
 
-Следим с 2026-12-23. Здесь появятся добавленные и убранные модели.
+Следим с 2026-12-24. Здесь появятся добавленные и убранные модели.
 
 ---
 
