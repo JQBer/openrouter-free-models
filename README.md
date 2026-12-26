@@ -2,7 +2,7 @@
 
 # OpenRouter free models
 
-**12 models** you can call for free right now. Checked every day against the public OpenRouter API. Last check: 2026-12-25.
+**12 models** you can call for free right now. Checked every day against the public OpenRouter API. Last check: 2026-12-26.
 
 | Model | ID | Context | Input | Tools | Free until |
 | - | - | - | - | - | - |
@@ -51,7 +51,7 @@ Free providers may store prompts or train on them. Do not send passwords or priv
 
 ## Changes
 
-Tracking started on 2026-12-25. Added and removed models will appear here.
+Tracking started on 2026-12-26. Added and removed models will appear here.
 
 ---
 
